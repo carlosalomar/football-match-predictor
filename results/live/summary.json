@@ -1,9 +1,9 @@
 {
-  "matches_scored": 107,
+  "matches_scored": 155,
   "log_loss": {
-    "model": 1.008836611153033,
-    "market_average_closing": 0.9871143938253438,
-    "betfair_exchange_closing": 0.9912733908508687
+    "model": 1.034400853981443,
+    "market_average_closing": 1.0146882269160036,
+    "betfair_exchange_closing": 1.0198871251009454
   },
-  "updated_at": "2026-12-04T16:48:09Z"
+  "updated_at": "2026-12-08T20:11:39Z"
 }
